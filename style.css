@@ -1,0 +1,16 @@
+html{
+    font-size: 15px;
+}
+body{
+    font-family: "Poppins";
+    color: hsl(212, 6%, 44%);
+    background-color: hsl(0, 0%, 98%);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+.card{
+    background-color: hsl(0, 0%, 100%);
+}
+.attribution { font-size: 11px; text-align: center; }
+.attribution a { color: hsl(228, 45%, 44%); }
