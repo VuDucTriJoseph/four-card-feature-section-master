@@ -3,14 +3,79 @@ html{
 }
 body{
     font-family: "Poppins";
-    color: hsl(212, 6%, 44%);
+    color: hsl(234, 12%, 34%);
     background-color: hsl(0, 0%, 98%);
     min-height: 100vh;
     display: flex;
     flex-direction: column;
 }
+p{
+    color: hsl(212, 6%, 44%);
+}
+.container{
+    width: 320px;
+    padding: 10px;
+    margin: auto;
+}
+header{
+    text-align: center;
+    margin: 3rem 0;
+}
+header h1{
+    font-size: 1.6rem;
+    font-weight: 600;
+    margin-top: 0.3rem;
+}
+#small{
+    font-weight: 200;
+    margin-bottom: 0.3rem;
+}
+main{
+    display: flex;
+    flex-direction: column;
+    gap: 1.8rem;
+}
 .card{
     background-color: hsl(0, 0%, 100%);
+    padding: 2rem;
+    border-top: solid 4px;
+    border-radius: 0.3rem;
+    width: 270px;
+    padding-bottom: 2.5rem;
+    display: flex; 
+    flex-direction: column;
+    box-shadow: 0.1rem 0.4rem 0.95rem rgb(178, 204, 212);
 }
-.attribution { font-size: 11px; text-align: center; }
+.card h2{
+    font-weight:600;
+    font-size: 1.3rem;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+.card p{
+    /* font-weight:600;  */
+    /* font-size: 1rem; */
+    margin: 0.5rem 0;
+    
+}
+.card img{
+    width: 64px;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    margin-left: auto;
+}
+.cyan{
+    border-top-color: hsl(180, 62%, 55%);
+}
+.red{
+    border-top-color: hsl(0, 78%, 62%);
+}
+.orange{
+    border-top-color: hsl(34, 97%, 64%);
+}
+.blue{
+    border-top-color: hsl(212, 86%, 64%);
+}
+
+.attribution { font-size: 11px; text-align: center; margin: auto;}
 .attribution a { color: hsl(228, 45%, 44%); }
