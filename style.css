@@ -16,6 +16,7 @@ p{
     width: 320px;
     padding: 10px;
     margin: auto;
+    
 }
 header{
     text-align: center;
@@ -77,5 +78,44 @@ main{
     border-top-color: hsl(212, 86%, 64%);
 }
 
-.attribution { font-size: 11px; text-align: center; margin: auto;}
+.attribution { font-size: 11px; text-align: center; margin-bottom: 1rem; margin-top: auto;}
 .attribution a { color: hsl(228, 45%, 44%); }
+
+@media (min-width:376px){
+    body{
+        display: grid;
+        grid-template-rows: auto auto;
+        gap: 5rem;
+    }
+    main{
+        height: 184px;
+        display: grid;
+        grid-template-columns: auto auto auto;
+        /* grid-template-rows: auto auto auto; */
+    }
+    .container{
+        width: auto;
+        height: auto;
+        /* display: flex;
+        flex-direction: column; */
+        margin: 2rem auto;
+    }
+    .card{
+        width: 300px;
+    }
+    .cyan{
+        grid-row-start: 1;
+        grid-row-end: 3;
+        align-self: center;
+    }
+    .blue{
+        grid-column: 3;
+        grid-row: 1 / span 2;
+        align-self: center;
+    }
+    header{
+        max-width: 500px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
